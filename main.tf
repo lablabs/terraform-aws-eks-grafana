@@ -10,7 +10,7 @@ locals {
   addon = {
     name = "grafana"
 
-    helm_chart_version = "11.3.6"
+    helm_chart_version = "14.5.0" # 13.3.1
     helm_repo_url      = "https://grafana-community.github.io/helm-charts"
   }
 
